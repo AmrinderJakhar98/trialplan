@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use TrialPlan, please cite it as below."
+title: "TrialPlan: planning software for field trials"
+type: software
+authors:
+  - family-names: Jakhar
+    given-names: Amrinder
+    affiliation: "Bastos Lab, University of Georgia"
+    website: "https://amrinderjakhar.com"
+    orcid: "https://orcid.org/0009-0001-9110-8118"
+version: "1.1.0"
+date-released: "2026-12-04"
+url: "https://amrinderjakhar.shinyapps.io/trialplan/"
+keywords:
+  - field trials
+  - experimental design
+  - agronomy
+  - on-farm research
+  - shiny
+# doi: "10.5281/zenodo.XXXXXXX"   # add after Zenodo makes the DOI
