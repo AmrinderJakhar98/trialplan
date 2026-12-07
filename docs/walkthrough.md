@@ -7,7 +7,7 @@ don't need any files of your own.
 
 ## 1. Open the app
 
-Open https://amrinderjakhar.shinyapps.io/trialplan/. Home shows the three steps, an example plot map and a
+Open https://amrinderjakhar-trialplan.share.connect.posit.cloud/. Home shows the three steps, an example plot map and a
 **Where to start** list. Press **Try a worked example**.
 
 ![Home](img/01_home.jpg)
