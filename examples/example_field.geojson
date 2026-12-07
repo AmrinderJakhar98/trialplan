@@ -1,0 +1,1 @@
+{"type": "FeatureCollection", "features": [{"type": "Feature", "properties": {"name": "Small-plot example field"}, "geometry": {"type": "Polygon", "coordinates": [[[-83.4621476, 31.4128749], [-83.4618315, 31.4123245], [-83.4632691, 31.4117173], [-83.4635852, 31.4122677], [-83.4621476, 31.4128749]]]}}]}
