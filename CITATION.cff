@@ -10,7 +10,7 @@ authors:
     orcid: "https://orcid.org/0009-0001-9110-8118"
 version: "1.1.0"
 date-released: "2026-12-04"
-url: "https://amrinderjakhar.shinyapps.io/trialplan/"
+url: "https://amrinderjakhar-trialplan.share.connect.posit.cloud/"
 keywords:
   - field trials
   - experimental design

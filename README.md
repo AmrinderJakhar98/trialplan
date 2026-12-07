@@ -3,7 +3,7 @@
 **Free planning software for field trials, in your browser.**
 Choose the design, lay it out on your field, then analyze the harvest.
 
-**Open the app:** https://amrinderjakhar.shinyapps.io/trialplan/
+**Open the app:** https://amrinderjakhar-trialplan.share.connect.posit.cloud/
 
 TrialPlan is for agronomy researchers, extension staff, students and growers who run replicated field trials.
 It uses free public data only, and nothing needs to be installed.
@@ -48,14 +48,14 @@ Uploads are limited to 25 MB.
   USGS 3DEP, Microsoft Planetary Computer). If one is down, that step waits or says so; try again later.
   Soil maps cover the United States only.
 - Open data are a guide. Walk the field before you commit.
-- The app runs on a free server, so the first open can be slow.
+- The app runs on the free plan of Posit Connect Cloud, so the first open can be slow.
 
 ## How to cite
 
 Use the **Cite this repository** button on this page, or:
 
 > Amrinder Jakhar (2026). TrialPlan (version 1.1.0): planning software for field trials.
-> https://amrinderjakhar.shinyapps.io/trialplan/
+> https://amrinderjakhar-trialplan.share.connect.posit.cloud/
 
 Please also cite the data sources you used; the app's reports and ZIP files name them.
 BibTeX and RIS are in the app under **About > How to cite**.

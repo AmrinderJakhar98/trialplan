@@ -4,6 +4,8 @@ Each entry names the app version it describes. Dates are YYYY-MM-DD.
 
 ## Unreleased
 
+- The app moved from shinyapps.io to Posit Connect Cloud: https://amrinderjakhar-trialplan.share.connect.posit.cloud/
+  The old shinyapps.io address redirects there.
 - Home: one "Where to start" list replaces the three start menus; a line on what you take away.
 - Plan a trial: each step in the sub-tab row gets a tick once it is done.
 - Field Layout: new download, Plots (GPX), for a phone or GPS.
